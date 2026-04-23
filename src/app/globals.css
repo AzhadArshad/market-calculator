@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #08090f;
+  --surface: #0f1221;
+  --surface2: #141828;
+  --border: rgba(255,255,255,0.07);
+  --accent: #5b6ef5;
+  --accent2: #7c3aed;
+  --green: #10b981;
+  --red: #ef4444;
+  --amber: #f59e0b;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: #e2e8f0;
+  font-family: system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse 70% 50% at 15% -5%, rgba(91,110,245,0.13) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 40% at 85% 105%, rgba(124,58,237,0.10) 0%, transparent 60%);
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; }
+input[type="number"] { -moz-appearance: textfield; }
